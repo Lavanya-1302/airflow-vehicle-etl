@@ -1,0 +1,18 @@
+{"timestamp":"2026-03-18T06:34:31.372389Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-18T06:34:31.374044Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/vehicle_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-18T06:34:31.389122Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/vehicle_pipeline.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-03-18T06:34:31.405952Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:34:31.406505Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:34:31.406913Z","level":"info","event":"Current task name:automated_cleaning_task","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:34:31.407231Z","level":"info","event":"Dag name:milestone_3_automation","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:34:31.408709Z","level":"info","event":"--- MILESTONE 3: STARTING AUTOMATION ---","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":17}
+{"timestamp":"2026-03-18T06:34:31.408884Z","level":"info","event":"STEP 1: Searching for input file at: /opt/airflow/data/raw/extracted_data.csv","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":18}
+{"timestamp":"2026-03-18T06:34:31.410408Z","level":"info","event":"STEP 2: File found! Loading data into pandas...","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":22}
+{"timestamp":"2026-03-18T06:34:31.425690Z","level":"info","event":"STEP 3: Data loaded successfully. Row count: 4340","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":27}
+{"timestamp":"2026-03-18T06:34:31.459479Z","level":"info","event":"STEP 4: Cleaning complete. Removed 0 rows.","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":42}
+{"timestamp":"2026-03-18T06:34:31.459712Z","level":"info","event":"SUCCESS: Cleaned data saved to: /opt/airflow/data/final/cleaned_data_20260318.csv","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":43}
+{"timestamp":"2026-03-18T06:34:31.459850Z","level":"info","event":"--- MILESTONE 3: PIPELINE FINISHED ---","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":44}
+{"timestamp":"2026-03-18T06:34:31.460492Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-18T06:34:31.477039Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:34:31.477467Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:34:31.477864Z","level":"info","event":"Task operator:<Task(PythonOperator): automated_cleaning_task>","logger":"task.stdout"}

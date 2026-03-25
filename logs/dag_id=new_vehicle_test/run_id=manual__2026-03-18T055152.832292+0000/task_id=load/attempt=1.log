@@ -1,0 +1,11 @@
+{"timestamp":"2026-03-18T05:51:58.690810Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-18T05:51:58.693106Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/scripts/vehicle_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-18T05:51:58.805950Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T05:51:58.806546Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-18T05:51:58.806774Z","level":"info","event":"Current task name:load","logger":"task.stdout"}
+{"timestamp":"2026-03-18T05:51:58.806993Z","level":"info","event":"Dag name:new_vehicle_test","logger":"task.stdout"}
+{"timestamp":"2026-03-18T05:51:58.897586Z","level":"info","event":"Data successfully loaded to: /opt/airflow/data/final/loaded_data.csv","logger":"task.stdout"}
+{"timestamp":"2026-03-18T05:51:58.897714Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-18T05:51:58.919823Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T05:51:58.920432Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-18T05:51:58.921169Z","level":"info","event":"Task operator:<Task(PythonOperator): load>","logger":"task.stdout"}

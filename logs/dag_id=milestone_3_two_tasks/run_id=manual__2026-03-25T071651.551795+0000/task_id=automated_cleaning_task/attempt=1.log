@@ -1,0 +1,12 @@
+{"timestamp":"2026-03-25T07:16:52.655382Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-25T07:16:52.656882Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/vehicle_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-25T07:16:52.670118Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/vehicle_pipeline.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-03-25T07:16:52.690475Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-25T07:16:52.690949Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-25T07:16:52.691446Z","level":"info","event":"Current task name:automated_cleaning_task","logger":"task.stdout"}
+{"timestamp":"2026-03-25T07:16:52.691915Z","level":"info","event":"Dag name:milestone_3_two_tasks","logger":"task.stdout"}
+{"timestamp":"2026-03-25T07:16:52.753181Z","level":"info","event":"SUCCESS: 4340 rows saved.","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":63}
+{"timestamp":"2026-03-25T07:16:52.754031Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-25T07:16:52.774703Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-25T07:16:52.775176Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-25T07:16:52.775598Z","level":"info","event":"Task operator:<Task(PythonOperator): automated_cleaning_task>","logger":"task.stdout"}

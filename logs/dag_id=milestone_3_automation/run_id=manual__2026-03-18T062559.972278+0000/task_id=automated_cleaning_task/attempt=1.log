@@ -1,0 +1,13 @@
+{"timestamp":"2026-03-18T06:26:00.715149Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-18T06:26:00.717255Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/vehicle_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-18T06:26:00.729156Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/vehicle_pipeline.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-03-18T06:26:00.745856Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:26:00.746363Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:26:00.746762Z","level":"info","event":"Current task name:automated_cleaning_task","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:26:00.747108Z","level":"info","event":"Dag name:milestone_3_automation","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:26:00.748156Z","level":"info","event":"Automation started: Fetching data from /data folder...","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":16}
+{"timestamp":"2026-03-18T06:26:00.800439Z","level":"info","event":"Successfully cleaned 4340 rows. Saved to /opt/airflow/data/final/cleaned_data_20260318.csv","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":27}
+{"timestamp":"2026-03-18T06:26:00.801361Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-18T06:26:00.818124Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:26:00.818610Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-18T06:26:00.819065Z","level":"info","event":"Task operator:<Task(PythonOperator): automated_cleaning_task>","logger":"task.stdout"}

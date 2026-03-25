@@ -1,0 +1,30 @@
+{"timestamp":"2026-03-18T07:12:40.521864Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-18T07:12:40.524224Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/vehicle_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-18T07:12:40.524990Z","level":"error","event":"Dag not found during start up","dag_id":"milestone_3_automation","bundle":"BundleInfo(name='dags-folder', version=None)","path":"vehicle_pipeline.py","logger":"task","filename":"task_runner.py","lineno":664}
+{"timestamp":"2026-03-18T07:12:40.525665Z","level":"warning","event":"Rescheduling task during startup, marking task as UP_FOR_RESCHEDULE","logger":"task","filename":"task_runner.py","lineno":1625}
+{"timestamp":"2026-03-18T07:13:41.904255Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-18T07:13:41.905992Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/vehicle_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-18T07:13:41.906567Z","level":"error","event":"Dag not found during start up","dag_id":"milestone_3_automation","bundle":"BundleInfo(name='dags-folder', version=None)","path":"vehicle_pipeline.py","logger":"task","filename":"task_runner.py","lineno":664}
+{"timestamp":"2026-03-18T07:13:41.907165Z","level":"warning","event":"Rescheduling task during startup, marking task as UP_FOR_RESCHEDULE","logger":"task","filename":"task_runner.py","lineno":1625}
+{"timestamp":"2026-03-18T07:14:43.271106Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-18T07:14:43.273843Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/vehicle_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-18T07:14:43.274996Z","level":"error","event":"Dag not found during start up","dag_id":"milestone_3_automation","bundle":"BundleInfo(name='dags-folder', version=None)","path":"vehicle_pipeline.py","logger":"task","filename":"task_runner.py","lineno":664}
+{"timestamp":"2026-03-18T07:14:43.275655Z","level":"warning","event":"Rescheduling task during startup, marking task as UP_FOR_RESCHEDULE","logger":"task","filename":"task_runner.py","lineno":1625}
+{"timestamp":"2026-03-18T07:15:44.493019Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-18T07:15:44.495398Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/vehicle_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-18T07:15:44.514995Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/vehicle_pipeline.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-03-18T07:15:44.559002Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T07:15:44.560331Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-18T07:15:44.560714Z","level":"info","event":"Current task name:automated_cleaning_task","logger":"task.stdout"}
+{"timestamp":"2026-03-18T07:15:44.561159Z","level":"info","event":"Dag name:milestone_3_automation","logger":"task.stdout"}
+{"timestamp":"2026-03-18T07:15:44.563553Z","level":"info","event":"--- MILESTONE 3: PIPELINE STARTING ---","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":42}
+{"timestamp":"2026-03-18T07:15:44.563818Z","level":"info","event":"STEP 1: Checking for source file at: /opt/airflow/data/raw/extracted_data.csv","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":43}
+{"timestamp":"2026-03-18T07:15:44.565652Z","level":"info","event":"STEP 2: File found. Loading into pandas...","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":46}
+{"timestamp":"2026-03-18T07:15:44.584328Z","level":"info","event":"STEP 3: Data loaded successfully. Initial rows: 4340","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":50}
+{"timestamp":"2026-03-18T07:15:44.631224Z","level":"info","event":"STEP 4: Cleaning complete. Rows remaining: 4340","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":60}
+{"timestamp":"2026-03-18T07:15:44.631460Z","level":"info","event":"SUCCESS: Result saved to /opt/airflow/data/final/cleaned_data_20260318.csv","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":61}
+{"timestamp":"2026-03-18T07:15:44.631586Z","level":"info","event":"--- MILESTONE 3: PIPELINE FINISHED ---","logger":"airflow.task","filename":"vehicle_pipeline.py","lineno":62}
+{"timestamp":"2026-03-18T07:15:44.632879Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-18T07:15:44.657697Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T07:15:44.658219Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-18T07:15:44.658850Z","level":"info","event":"Task operator:<Task(PythonOperator): automated_cleaning_task>","logger":"task.stdout"}
